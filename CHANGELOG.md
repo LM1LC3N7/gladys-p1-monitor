@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -114,7 +116,8 @@ the notes of the version's GitHub Release.
   its loading, so an old date never widens what an acceptance takes; the
   sums of tariffs require a finite total.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.2...v0.1.3
