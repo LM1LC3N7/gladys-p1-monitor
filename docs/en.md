@@ -19,6 +19,8 @@ without any cloud or account.
 Use the one that matches what is plugged into your meter: two of them on the
 same meter would count the consumption twice in the energy monitoring.
 
+P1-Monitor and its logo are trademarks of ZTATZ. This integration is unofficial and is not affiliated with, endorsed or sponsored by ZTATZ.
+
 ## What you get
 
 One "P1 Monitor" device, with only what your meter gives:

@@ -57,3 +57,7 @@ The plausibility guard of the billed index (`src/guard.js`), the `/data`
 store (`src/store.js`) and the address parser (`src/config.js`) come from the
 sibling integration [gladys-youless](https://github.com/LM1LC3N7/gladys-youless),
 same project, Apache-2.0.
+
+## Trademarks
+
+P1-Monitor and its logo are trademarks of ZTATZ. This integration is unofficial and is not affiliated with, endorsed or sponsored by ZTATZ.

@@ -15,6 +15,8 @@ integrations, which read those boxes: one meter, one of them.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+P1-Monitor and its logo are trademarks of ZTATZ. This integration is unofficial and is not affiliated with, endorsed or sponsored by ZTATZ.
+
 ## How it works
 
 ```

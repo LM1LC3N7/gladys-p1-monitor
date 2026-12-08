@@ -20,6 +20,8 @@ Utilisez celle qui correspond à ce qui est branché sur votre compteur : deux
 d'entre elles sur le même compteur compteraient deux fois la consommation dans
 le suivi énergétique.
 
+P1-Monitor et son logo sont des marques de ZTATZ. Cette intégration est non officielle, sans lien avec ZTATZ ni approuvée par ZTATZ.
+
 ## Ce que vous obtenez
 
 Un appareil « P1 Monitor », avec seulement ce que votre compteur fournit :

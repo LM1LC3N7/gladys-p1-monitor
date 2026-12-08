@@ -40,6 +40,7 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://www.ztatz.nl (redirects to https://www.p1-monitor.nl, P1-monitor-icon-50x250-website-transparent-4.png); owner ZTATZ read in the footer (© 2026 ZTATZ); no press kit or brand rules found.
 - **SDK `^0.16.0`** (2026-10-27, migration wave 4): 0.16.0 is on npm since
   2026-10-25 (a stale npm cache said otherwise); it adds the ai, tts and music
   types; no effect here (`poll_frequency` unused). `keywords`, `countries`
