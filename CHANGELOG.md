@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of P1-Monitor (with its trademark notice)
@@ -120,7 +122,8 @@ the notes of the version's GitHub Release.
   its loading, so an old date never widens what an acceptance takes; the
   sums of tariffs require a finite total.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-p1-monitor/compare/v0.1.3...v0.1.4
